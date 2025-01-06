@@ -1,0 +1,3 @@
+Welcome to the KoDEx wiki!
+
+Here we'll go into more depth in various topics...
